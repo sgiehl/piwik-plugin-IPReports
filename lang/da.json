@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "IP-adresse",
+        "IPs": "IP-adresser",
+        "WidgetIPTypes": "Brug af IPv4 / IPv6",
+        "WidgetIPs": "Top-IP-adresser"
+    }
+}

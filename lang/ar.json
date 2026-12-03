@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "عنوان IP",
+        "IPs": "عناوين IP",
+        "WidgetIPTypes": "استخدام IPv4 / IPv6",
+        "WidgetIPs": "أبرز عناوين IP"
+    }
+}

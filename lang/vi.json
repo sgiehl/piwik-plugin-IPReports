@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "Địa chỉ IP",
+        "IPs": "Các địa chỉ IP",
+        "WidgetIPTypes": "Mức sử dụng IPv4 / IPv6",
+        "WidgetIPs": "Các địa chỉ IP hàng đầu"
+    }
+}
