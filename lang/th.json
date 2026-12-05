@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "ที่อยู่ IP",
+        "IPs": "ที่อยู่ IP",
+        "WidgetIPTypes": "การใช้งาน IPv4 / IPv6",
+        "WidgetIPs": "ที่อยู่ IP อันดับต้นๆ"
+    }
+}
