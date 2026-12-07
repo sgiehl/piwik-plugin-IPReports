@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "IP-aadress",
+        "IPs": "IP-aadressid",
+        "WidgetIPTypes": "IPv4 / IPv6 kasutus",
+        "WidgetIPs": "Levinumad IP-aadressid"
+    }
+}
