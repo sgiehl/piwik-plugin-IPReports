@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "IP adresas",
+        "IPs": "IP adresai",
+        "WidgetIPTypes": "IPv4 / IPv6 naudojimas",
+        "WidgetIPs": "Dažniausi IP adresai"
+    }
+}

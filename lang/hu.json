@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "IP-cím",
+        "IPs": "IP-címek",
+        "WidgetIPTypes": "IPv4 / IPv6 használat",
+        "WidgetIPs": "Leggyakoribb IP-címek"
+    }
+}
