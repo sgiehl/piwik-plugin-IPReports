@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "IP-tala",
+        "IPs": "IP-tölur",
+        "WidgetIPTypes": "Notkun IPv4 / IPv6",
+        "WidgetIPs": "Algengustu IP-tölur"
+    }
+}
