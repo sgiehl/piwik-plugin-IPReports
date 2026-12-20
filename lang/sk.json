@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "IP adresa",
+        "IPs": "IP adresy",
+        "WidgetIPTypes": "Používanie IPv4 / IPv6",
+        "WidgetIPs": "Najčastejšie IP adresy"
+    }
+}

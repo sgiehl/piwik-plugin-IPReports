@@ -1,5 +1,8 @@
 {
     "IPReports": {
-        "IP": "IP Адрес"
+        "IP": "IP Адрес",
+        "IPs": "IP-адреса",
+        "WidgetIPTypes": "Использование IPv4 / IPv6",
+        "WidgetIPs": "Наиболее частые IP-адреса"
     }
 }
