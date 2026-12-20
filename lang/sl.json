@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "Naslov IP",
+        "IPs": "Naslovi IP",
+        "WidgetIPTypes": "Uporaba IPv4 / IPv6",
+        "WidgetIPs": "Najpogostejši naslovi IP"
+    }
+}
