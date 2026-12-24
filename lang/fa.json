@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "نشانی IP",
+        "IPs": "نشانی‌های IP",
+        "WidgetIPTypes": "استفاده از IPv4 / IPv6",
+        "WidgetIPs": "نشانی‌های IP برتر"
+    }
+}

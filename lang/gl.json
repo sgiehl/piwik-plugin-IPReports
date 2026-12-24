@@ -1,1 +1,8 @@
-{}
+{
+    "IPReports": {
+        "IP": "Enderezo IP",
+        "IPs": "Enderezos IP",
+        "WidgetIPTypes": "Uso de IPv4 / IPv6",
+        "WidgetIPs": "Enderezos IP principais"
+    }
+}
